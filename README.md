@@ -1,70 +1,53 @@
-<h1 align="center">Hi there, I'm Esraa 👋</h1>
+# Hi, I'm Esraa Taha 👋
 
-<p align="center">
-  <i>Turning ideas into code and code into impact 🚀</i>
-</p>
+**AI Engineer | Generative AI · LLMs · RAG · Arabic NLP**
 
----
+Computer Science graduate of Ain Shams University (2026), building LLM applications end to end — from fine-tuning and retrieval to APIs and Docker deployment. I completed an AI & Data Analysis Train-to-Hire traineeship at VO Technology with ITIDA, contributing to an Agentic AI system for Odoo ERP integration.
 
-<h2>🚀 About Me</h2>
-<p align="center">
-  I'm a Computer Science student at Ain Shams University with a strong passion for Artificial Intelligence, Machine Learning, and solving real-world problems through technology. I enjoy turning ideas into practical solutions, whether it’s building smart IoT systems, crafting intuitive front-end experiences, or training ML models on real datasets. I'm always learning, experimenting, and exploring new tools to level up my skills and make an impact.
-</p>
-
-<p align="center">
-  <img src="https://media1.tenor.com/m/YrDIuqSUV48AAAAd/cat.gif" width="250" height="200" alt="Working Chick" />
-</p>
+🏆 1st Place — Machine Learning Competition 2025 (50+ participants)
 
 ---
 
-<h2>🔧 Skills & Tools</h2>
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scala/scala-original.svg" height="40" alt="Scala" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+### End-to-End AI Software Testing & Repair Framework
+An automated pipeline that extracts requirements from SRS documents, generates tests, and repairs failing code.
+- BERT requirement extraction: **91.82% accuracy / 90.57% F1** on 6,415 samples
+- Hybrid Regex + LLM structured JSON extraction
+- Graph-RAG with AST call-graph context and sandboxed Docker execution
+- QLoRA fine-tuning of Qwen2.5-Coder-7B on 14,000 bug-fix samples raised automated repair success from **67.1% to 91.5%** on HumanEvalFix (164 tasks, avg. 1.25 attempts)
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="40" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="40" alt="Arduino" />
-  <img src="https://img.icons8.com/color/48/000000/artificial-intelligence.png" height="40" alt="AI" />
-</p>
+### Local RAG System for CV-to-Job Matching
+Multilingual retrieval system matching CVs to job descriptions, with Arabic support.
+- Multilingual embeddings (50+ languages) with ChromaDB/HNSW
+- Arabic text preprocessing and OCR fallback for scanned Arabic CVs
+- Multi-provider LLM layer (Groq, Gemini, GPT-4o-mini, OpenRouter, Ollama)
+- FastAPI + Docker Compose, with documented edge-case failure analysis
 
----
-
-<h2>🧠 Projects I'm Proud Of</h2>
-
-- 🤖 **Tech Acquisition ML:** Predicted deal size and price using classification and regression models with advanced preprocessing, feature engineering, and real-time API deployment.
-- 🎙️ **Speaker Identification System (C# / DTW):** Identifies speakers using audio pattern matching with dynamic time warping and optimized pruning.
-- 🧵 **FOS (FCIS Operating System):** Built a lightweight OS using C and Bochs emulator with core features like process scheduling, dynamic memory allocation, shared memory for IPC, system calls, and fault handling for memory violations.
-- 🎬 **WatchHub (OOP):** A movie app with search, ratings, watch history, genre filters, and subscription logic built using object-oriented principles.
-- 🦑 **Squid Game (IoT / NodeMCU / MIT App):** Real-life version of “Red Light, Green Light” using ultrasonic sensors, servo motor, and mobile app.
-- 📱 **Planto (Frontend / UI/UX):** A clean, responsive plant management dashboard built with HTML, CSS, and JavaScript.
-- 📰 **News Management System (C++):** Desktop application for adding, categorizing, and managing news content with CRUD operations.
+### Food Recognition & Calorie Estimation
+Computer vision system across 85 food categories.
+- ResNet18/50 and Siamese Networks with Triplet Loss
+- UNet segmentation across 30 fruit types
+- Mass and calorie estimation from segmented portions
 
 ---
 
-<h2>📈 GitHub Stats</h2>
+## 🛠️ Skills
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esraa-taha&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+**GenAI & NLP:** LLM Fine-tuning (QLoRA/PEFT) · RAG / Graph-RAG · Arabic NLP · Embeddings · Hugging Face Transformers · Prompt Engineering
+
+**ML & CV:** PyTorch · Scikit-learn · Pandas · Computer Vision · Model Evaluation
+
+**Engineering:** Python · SQL · FastAPI · REST APIs · Structured JSON / Pydantic · ChromaDB · OCR (Tesseract) · Docker / Docker Compose · Git & GitHub · Linux
 
 ---
 
-<h2>📬 Connect With Me</h2>
+## 🌱 Currently
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/esraa-taha-mahmouds" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Esraa%20Taha-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:esraataha772@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-esraataha772@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+- Studying production RAG architecture — FastAPI services, PostgreSQL/PGVector, Celery, and deployment
+- Open to Junior AI Engineer roles: Cairo hybrid, Egypt on-site, or remote
+
+## 📬 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Esraa%20Taha-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/esraa-taha-mahmouds)
+[![Gmail](https://img.shields.io/badge/Gmail-esraataha772%40gmail.com-red?style=flat&logo=gmail)](mailto:esraataha772@gmail.com)
